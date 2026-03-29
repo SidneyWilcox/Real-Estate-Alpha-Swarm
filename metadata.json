@@ -1,0 +1,5 @@
+{
+  "name": "Real Estate Alpha Swarm",
+  "description": "A multi-agent ecosystem powered by Gemini and Python Orchestration for real estate scouting, zoning analysis, and deal closing.",
+  "requestFramePermissions": []
+}
